@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>cn.org.thinkcloud</groupId>
+        <artifactId>think-cloud-build</artifactId>
+        <version>1.2.2.RELEASE</version>
+    </parent>
+    <groupId>com.demo</groupId>
+    <artifactId>AutomationDemo</artifactId>
+    <version>1</version>
+    <packaging>pom</packaging>
+    <properties>
+        <rversion>1.0.1.RELEASE</rversion>
+    </properties>
+    <!--OWN Dependencies -->
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>${project.groupId}</groupId>
+                <artifactId>AutomationDemo-domain</artifactId>
+                <version>1</version>
+            </dependency>
+            <dependency>
+                <groupId>${project.groupId}</groupId>
+                <artifactId>AutomationDemo-repo-api</artifactId>
+                <version>1</version>
+            </dependency>
+            <dependency>
+                <groupId>${project.groupId}</groupId>
+                <artifactId>AutomationDemo-biz-api</artifactId>
+                <version>1</version>
+            </dependency>
+            <dependency>
+                <groupId>${project.groupId}</groupId>
+                <artifactId>AutomationDemo-manager-api</artifactId>
+                <version>1</version>
+            </dependency>
+            <dependency>
+                <groupId>${project.groupId}</groupId>
+                <artifactId>AutomationDemo-commons</artifactId>
+                <version>1</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+</project>

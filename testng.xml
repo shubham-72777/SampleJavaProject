@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite"  parallel="false">
+    <test name="annotationtestDemo">
+       <classes>
+           <class name="TestLayer.Demo"/>
+<!--           <class name="TC22">-->
+<!--               <methods>-->
+<!--                   <include name="Test5"/>-->
+<!--                   <include name="Test7"/>-->
+<!--               </methods>-->
+<!--           </class>-->
+
+<!--           <class name="TC1">-->
+<!--               <methods>-->
+<!--                   <include name="Test2"/>-->
+<!--                   <include name="Test1"/>-->
+<!--               </methods>-->
+<!--           </class>-->
+
+       </classes>
+
+    </test>
+</suite>

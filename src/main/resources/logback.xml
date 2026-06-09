@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <!-- Root logger level -->
+    <root level="INFO">
+        <appender-ref ref="STDOUT"/>
+    </root>
+
+    <!-- Silence TestNG completely -->
+    <logger name="org.testng" level="ERROR"/>
+    <logger name="org.testng.internal" level="ERROR"/>
+
+    <!-- Console appender -->
+    <property name="TZ" value="Asia/Kolkata"/>
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+
+            <pattern>
+                %d{yyyy-MM-dd HH:mm:ss,Asia/Kolkata} %-5level %logger{36} - %msg%n
+            </pattern>
+        </encoder>
+    </appender>
+
+</configuration>
